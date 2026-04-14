@@ -1,0 +1,87 @@
+/* إعدادات عامة */
+body {
+    margin: 0;
+    font-family: 'Cairo', Arial, sans-serif;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+}
+
+/* الهيدر */
+header {
+    background-color: rgba(0, 0, 0, 0.5);
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin-top: 5px;
+    font-size: 18px;
+    color: #ddd;
+}
+
+/* القائمة */
+nav {
+    background-color: rgba(0, 0, 0, 0.4);
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* الحاوية */
+.container {
+    padding: 20px;
+}
+
+/* الكروت */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    margin: 15px 0;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* العناوين */
+h2 {
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+/* اللائحة */
+ul {
+    padding-right: 20px;
+}
+
+ul li {
+    margin: 8px 0;
+}
+
+/* الفوتر */
+footer {
+    background-color: rgba(0, 0, 0, 0.5);
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 14px;
+}
